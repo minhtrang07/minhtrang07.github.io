@@ -1,0 +1,29 @@
+/* Cả trang */
+body { margin: 0; padding: 0; background: #ccc; }
+
+/* 1. MENU */
+nav#topmenu ul {
+  list-style: none;
+  background-color: #444;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+}
+nav#topmenu li {
+  display: inline-block;
+  font-size: 24px;
+  line-height: 40px;
+  height: 40px;
+  padding: 20px;
+}
+nav#topmenu a { text-decoration: none; color: #fff; }
+
+/* 2. NỘI DUNG */
+section { margin-left: 20px; }
+h1 { font-size: 28px; }
+header > p { font-style: italic; }
+article > p { font-size: 24px; }
+
+/* 3. CHÂN TRANG */
+footer { background: #444; color: #fff; text-align: center; }
+footer p { margin: 0; }
